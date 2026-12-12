@@ -174,6 +174,7 @@ Broken Outlines
 ### Fixes
 - Adjusted the censor pattern to work for all shaders again, restored all pervious functionality.
 
+## Version 1.066
 ### Note
 - This verison was a major rewrite, and should be done as a fresh install.
 
@@ -191,8 +192,22 @@ Broken Outlines
 - `\Transpareny` and `\Component` commands now point to the same internal paths.
 
 ### Fixes
-- Fixed Uncensor overmatching from previous verions
+- Fixed Uncensor overmatching from previous versions
 - Fixed Blue Outlines issue caused by not capturing the swizzle on custon outlines.
 
 ### Known issues
 - Transparenies are rendered near the end of the frame, and can have issues with rendering around other effects, and the UI, I will work to adderss this, and provide options in the future.
+
+## Version 1.07
+### Fix Known issue
+> Transparenies are rendered near the end of the frame, and can have issues with rendering around other effects, and the UI, I will work to adderss this, and provide options in the future.
+- A helpful user pointed out that [this](https://github.com/SinsOfSeven/TexFx/blob/a0702d486e114a9cd0872ad61691003b836086cd/hic_sunt_dracones/DefaultCustomShader.ini#L18-L31) very old branch of TexFx was a good solution to the UI order issue.
+So thank you Slaine_ and thank you past me. And thanks to other users who tried to point out similar solutions.
+
+## Version 1.073
+### Fix Known issue
+[Linnea](https://github.com/SinsOfSeven/TexFx/issues/54)
+[Outline Noise](https://github.com/SinsOfSeven/TexFx/issues/53)
+
+### Known issues
+- Game's transparent parts still not uncensored.
