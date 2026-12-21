@@ -211,3 +211,8 @@ So thank you Slaine_ and thank you past me. And thanks to other users who tried 
 
 ### Known issues
 - Game's transparent parts still not uncensored.
+- The fix for UI overlays sometimes just drops out, and I think it's a 3dm issue.
+
+## Version 1.07301
+### Fixed Issue
+- [Heavy Performance Costs](https://github.com/SinsOfSeven/TexFx/issues/55) for some users. 
